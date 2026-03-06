@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payments & Escrow | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Payments</h3>
+      <a href="#gateway">Payment gateway</a>
+      <a href="#escrow">Escrow</a>
+      <a href="#history">Payment history</a>
+    </div>
+  </aside>
+
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse-freelancers.html">Freelancers</a>
+      <a href="browse-services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="messaging.html">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="gateway" class="section hero-section">
+      <div class="section-header">
+        <h2>Secure payment gateway</h2>
+        <p>Clients pay through the platform; freelancers receive funds after milestones are approved.</p>
+      </div>
+      <div class="card-3d" style="padding:18px 20px;max-width:720px;">
+        <h3>Payment method</h3>
+        <p class="hero-subtitle">
+          UI mockup of a card/Wallet selection. In a real build, this would integrate with a payment provider.
+        </p>
+        <label>
+          Choose method
+          <select>
+            <option>Credit / Debit Card</option>
+            <option>Online Wallet</option>
+            <option>Bank transfer</option>
+          </select>
+        </label>
+        <button type="button" class="btn primary large" disabled>Pay now (front‑end only)</button>
+      </div>
+    </section>
+
+    <section id="escrow" class="section alt-bg">
+      <div class="section-header">
+        <h2>Escrow system</h2>
+        <p>Funds are held securely until work is delivered and approved.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card glass-3d">
+          <h3>For clients</h3>
+          <p>Deposit funds to escrow to show commitment and protect both sides.</p>
+        </article>
+        <article class="info-card glass-3d">
+          <h3>For freelancers</h3>
+          <p>See when funds are secured before starting work on milestones.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="history" class="section">
+      <div class="section-header">
+        <h2>Payment history & invoices</h2>
+        <p>Track all past payments, invoices, and transaction statuses.</p>
+      </div>
+      <div class="info-card glass-3d">
+        <p>This table mockup represents a list of transactions in the system analysis.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

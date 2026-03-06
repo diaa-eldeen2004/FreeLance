@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account Settings | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Settings</h3>
+      <a href="#profile" data-label="Profile">👤</a>
+      <a href="#theme" data-label="Theme">🌓</a>
+      <a href="#security" data-label="Security">🔒</a>
+      <a href="#payments" data-label="Payments">💳</a>
+      <a href="#prefs" data-label="Notifications">🔔</a>
+    </div>
+  </aside>
+
+ <!-- Navbar -->
+ <header class="navbar glass-3d">
+  <a href="index.html" class="nav-logo">
+    <span class="logo-cube"></span>
+    <span>FreeLance<span class="accent">Hub</span></span>
+  </a>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="browse-freelancers.html">Freelancers</a>
+    <a href="browse-services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="messaging.html">Messaging</a>
+    <a href="notifications.html">Notifications</a>
+    <a href="about.html">About</a>
+    <a href="settings.html" class="active">Settings</a>
+    <a href="help-support.html">Help</a>
+  </nav>
+  <div class="nav-actions">
+    <a href="login.html" class="btn ghost">Log in</a>
+    <a href="signup.html" class="btn primary">Join as Freelancer</a>
+  </div>
+  <button class="nav-toggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+  <main>
+    <section id="profile" class="section hero-section">
+      <div class="section-header">
+        <h2>Profile settings</h2>
+        <p>Edit name, avatar, bio, and role.</p>
+      </div>
+      <form class="card-3d" style="padding:18px 20px;max-width:720px;">
+        <label>
+          Display name
+          <input type="text" placeholder="Your name" />
+        </label>
+        <label>
+          Short bio
+          <textarea rows="3" placeholder="Tell clients or freelancers who you are and what you do."></textarea>
+        </label>
+        <label>
+          Role
+          <select>
+            <option>Freelancer</option>
+            <option>Client</option>
+            <option>Both</option>
+          </select>
+        </label>
+        <button type="submit" class="btn primary large" disabled>Save changes (front‑end only)</button>
+      </form>
+    </section>
+
+    <section id="theme" class="section alt-bg">
+      <div class="section-header">
+        <h2>Theme</h2>
+        <p>Switch between dark and light mode. Your choice is saved for all user pages.</p>
+      </div>
+      <div class="info-card glass-3d" style="max-width:640px;">
+        <div class="theme-row">
+          <span class="theme-label">Dark</span>
+          <label class="switch" aria-label="Toggle light theme">
+            <input id="themeToggle" type="checkbox" />
+            <span class="slider"></span>
+          </label>
+          <span class="theme-label">Light</span>
+        </div>
+        <p class="helper-text">This setting is stored in your browser (front‑end only).</p>
+      </div>
+    </section>
+
+    <section id="security" class="section alt-bg">
+      <div class="section-header">
+        <h2>Password & security</h2>
+        <p>Manage login details to keep your account safe.</p>
+      </div>
+      <form class="info-card glass-3d" style="max-width:640px;">
+        <label>
+          Current password
+          <input type="password" />
+        </label>
+        <label>
+          New password
+          <input type="password" />
+        </label>
+        <label>
+          Confirm new password
+          <input type="password" />
+        </label>
+        <button type="submit" class="btn primary small" disabled>Update password</button>
+      </form>
+    </section>
+
+    <section id="payments" class="section">
+      <div class="section-header">
+        <h2>Payment methods</h2>
+        <p>Store payout and funding details securely.</p>
+      </div>
+      <div class="info-card glass-3d">
+        <p>UI placeholder for adding and managing payment methods.</p>
+        <p style="margin-top:6px;"><a href="payment.html">Go to Payment page</a></p>
+      </div>
+    </section>
+
+    <section id="prefs" class="section alt-bg">
+      <div class="section-header">
+        <h2>Notification preferences</h2>
+        <p>Choose which email and in‑app notifications you receive.</p>
+      </div>
+      <div class="info-card glass-3d">
+        <p>Toggle options for project, message, and financial notifications.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

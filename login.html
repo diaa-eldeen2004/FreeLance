@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Quick Jump</h3>
+      <a href="#login-main" data-label="Top">⬆️</a>
+      <a href="#help-links" data-label="Help">🆘</a>
+      <a href="#benefits" data-label="Why log in">💡</a>
+    </div>
+  </aside>
+
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse-freelancers.html">Freelancers</a>
+      <a href="browse-services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="messaging.html">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="login-main" class="section hero-section">
+      <div class="section-header">
+        <h1 class="hero-title tilt-3d">Welcome back</h1>
+        <p class="hero-subtitle">
+          Log in to manage your projects, proposals, messages, and payments in one structured dashboard.
+        </p>
+      </div>
+      <form class="card-3d" autocomplete="off" style="padding:18px 20px;max-width:520px;margin:0 auto;">
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Password
+          <input type="password" placeholder="Enter your password" required />
+        </label>
+        <div class="helper-row">
+          <label class="checkbox-row">
+            <input type="checkbox" />
+            <span>Remember me</span>
+          </label>
+          <a href="#help-links">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn primary large" disabled>Log in (front‑end only)</button>
+        <div class="divider">
+          <span>or</span>
+        </div>
+        <button type="button" class="btn ghost large">Continue with Google</button>
+        <p class="helper-text">
+          New to FreeLanceHub?
+          <a href="signup.html">Create an account</a>
+        </p>
+      </form>
+    </section>
+
+    <section id="help-links" class="section alt-bg">
+      <div class="section-header">
+        <h2>Having trouble signing in?</h2>
+        <p>Use these options to recover or secure your account.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card glass-3d">
+          <h3>Reset password</h3>
+          <p class="hero-subtitle">
+            In a full system, this would send a reset link to your registered email. For this front‑end prototype,
+            it simply demonstrates the UI.
+          </p>
+        </article>
+        <article class="info-card glass-3d">
+          <h3>Contact support</h3>
+          <p>
+            If you suspect unusual activity or cannot access your account, use the Help & Support page to submit a
+            ticket to the admin team.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="benefits" class="section cta-section">
+      <div class="cta-card card-3d" data-tilt>
+        <h2>Your dashboard is one login away</h2>
+        <p>
+          Access active projects, messages, notifications, analytics, and secure payments through a single
+          centralized panel.
+        </p>
+        <div class="cta-actions">
+          <a href="dashboard.html" class="btn primary large">Preview dashboard UI</a>
+          <a href="help-support.html" class="btn ghost large">View Help & support</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

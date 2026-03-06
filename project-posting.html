@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post a Project | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Post project</h3>
+      <a href="#project-form">Details</a>
+      <a href="#skills">Skills</a>
+      <a href="#attachments">Attachments</a>
+    </div>
+  </aside>
+
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse-freelancers.html">Freelancers</a>
+      <a href="browse-services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="messaging.html">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="project-form" class="section hero-section">
+      <div class="section-header">
+        <h2>Post a new project</h2>
+        <p>Structured forms help clients clearly communicate scope, budget, and timeline.</p>
+      </div>
+      <form class="card-3d" style="padding:18px 20px;max-width:720px;margin-top:10px;">
+        <label>
+          Project title
+          <input type="text" placeholder="e.g., Redesign marketing website" required />
+        </label>
+        <label>
+          Description
+          <textarea rows="4" placeholder="Describe the project goals, deliverables, and target audience." required></textarea>
+        </label>
+        <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:8px;">
+          <label>
+            Budget (USD)
+            <input type="number" placeholder="e.g., 1500" />
+          </label>
+          <label>
+            Deadline
+            <input type="date" />
+          </label>
+        </div>
+        <label style="margin-top:10px;">
+          Project type
+          <select>
+            <option>Fixed price</option>
+            <option>Hourly</option>
+          </select>
+        </label>
+        <button type="submit" class="btn primary large" disabled>Post project (front‑end only)</button>
+      </form>
+    </section>
+
+    <section id="skills" class="section alt-bg">
+      <div class="section-header">
+        <h2>Skills required</h2>
+        <p>Select skills so the right freelancers can quickly find your project.</p>
+      </div>
+      <div class="pill-row">
+        <span class="pill">React</span>
+        <span class="pill">Node.js</span>
+        <span class="pill">UI/UX</span>
+        <span class="pill">Copywriting</span>
+        <span class="pill">SEO</span>
+        <span class="pill">Video editing</span>
+      </div>
+    </section>
+
+    <section id="attachments" class="section">
+      <div class="section-header">
+        <h2>Attach files</h2>
+        <p>Briefs, wireframes, and references can be added to clarify expectations.</p>
+      </div>
+      <div class="info-card glass-3d">
+        <p>In a full implementation, this area would allow drag‑and‑drop or file selection for uploads.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

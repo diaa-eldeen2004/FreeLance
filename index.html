@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freelancer Marketplace | Home</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Left quick navigation shortcuts -->
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Quick Jump</h3>
+      <a href="#hero" data-label="Top">⬆️</a>
+      <a href="#search" data-label="Search">🔍</a>
+      <a href="#categories" data-label="Categories">🗂️</a>
+      <a href="#featured-freelancers" data-label="Freelancers">👤</a>
+      <a href="#featured-services" data-label="Services">🛠️</a>
+      <a href="#how-it-works" data-label="How it works">📋</a>
+      <a href="#testimonials" data-label="Testimonials">💬</a>
+      <a href="#cta" data-label="Join now">🚀</a>
+    </div>
+  </aside>
+
+  <!-- Navbar -->
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="browse-freelancers.html">Freelancers</a>
+      <a href="browse-services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="messaging.html">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section id="hero" class="section hero-section">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title tilt-3d">
+            Connect with <span class="accent">verified freelancers</span> in seconds.
+          </h1>
+          <p class="hero-subtitle">
+            A structured, transparent freelance marketplace that helps clients hire smarter and freelancers shine through
+            organized profiles, portfolios, and fair ratings.
+          </p>
+          <div class="hero-actions">
+            <a href="signup.html" class="btn primary large">Get Started</a>
+            <a href="#how-it-works" class="btn ghost large">See how it works</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-card glass-3d">
+              <span class="stat-number">12k+</span>
+              <span class="stat-label">Verified freelancers</span>
+            </div>
+            <div class="stat-card glass-3d">
+              <span class="stat-number">8.5k</span>
+              <span class="stat-label">Projects completed</span>
+            </div>
+            <div class="stat-card glass-3d">
+              <span class="stat-number">4.9★</span>
+              <span class="stat-label">Average rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="floating-card card-3d" data-tilt>
+            <h3>Live Project</h3>
+            <p>Redesign SaaS dashboard</p>
+            <div class="pill-row">
+              <span class="pill">UI/UX Design</span>
+              <span class="pill">Figma</span>
+            </div>
+            <div class="card-meta">
+              <span>Budget: $1,200</span>
+              <span>Due in 10 days</span>
+            </div>
+          </div>
+          <div class="floating-card card-3d delay-1" data-tilt>
+            <h3>Top Freelancer</h3>
+            <p>Ahmed Ali · Full‑Stack Dev</p>
+            <div class="rating-row">
+              <span>4.9★</span>
+              <span>120 reviews</span>
+            </div>
+            <div class="pill-row">
+              <span class="pill">React</span>
+              <span class="pill">Node.js</span>
+              <span class="pill">AWS</span>
+            </div>
+          </div>
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search section -->
+    <section id="search" class="section search-section">
+      <div class="section-header">
+        <h2>Search the marketplace</h2>
+        <p>Find freelancers, services, or projects tailored to your needs.</p>
+      </div>
+      <div class="search-bar glass-3d">
+        <input type="text" placeholder="Search freelancers, services, or skills..." />
+        <select>
+          <option>All categories</option>
+          <option>Web Development</option>
+          <option>Graphic Design</option>
+          <option>Digital Marketing</option>
+          <option>Content Writing</option>
+        </select>
+        <button class="btn primary">Search</button>
+      </div>
+      <div class="search-quick-links">
+        <button class="chip">Find a developer</button>
+        <button class="chip">Hire a designer</button>
+        <button class="chip">Boost my marketing</button>
+        <button class="chip">Write blog content</button>
+      </div>
+    </section>
+
+    <!-- Popular categories -->
+    <section id="categories" class="section categories-section">
+      <div class="section-header">
+        <h2>Popular categories</h2>
+        <p>Organized skill‑based categories for faster discovery.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card card-3d" data-tilt>
+          <h3>Web Development</h3>
+          <p>Front‑end, back‑end, full‑stack, and everything in between.</p>
+          <span class="tag">1,240 freelancers</span>
+        </article>
+        <article class="info-card card-3d" data-tilt>
+          <h3>Graphic Design</h3>
+          <p>Branding, logos, illustrations, and visual storytelling.</p>
+          <span class="tag">980 freelancers</span>
+        </article>
+        <article class="info-card card-3d" data-tilt>
+          <h3>Digital Marketing</h3>
+          <p>SEO, social media, paid ads, and growth campaigns.</p>
+          <span class="tag">760 freelancers</span>
+        </article>
+        <article class="info-card card-3d" data-tilt>
+          <h3>Content & Copywriting</h3>
+          <p>Blogs, scripts, UX writing, and high‑impact copy.</p>
+          <span class="tag">640 freelancers</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured freelancers -->
+    <section id="featured-freelancers" class="section">
+      <div class="section-header">
+        <h2>Featured freelancers</h2>
+        <p>Professionals with verified skills and strong track records.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="freelancer-card card-3d" data-tilt>
+          <div class="avatar avatar-1"></div>
+          <h3>Sarah Johnson</h3>
+          <p class="role">UI/UX Designer</p>
+          <p class="meta">4.9★ · 85 projects</p>
+          <p class="description">Designs clean, conversion‑focused interfaces for SaaS and mobile apps.</p>
+          <a href="freelancer-profile.html" class="btn ghost small">View profile</a>
+        </article>
+        <article class="freelancer-card card-3d" data-tilt>
+          <div class="avatar avatar-2"></div>
+          <h3>Mohamed Hassan</h3>
+          <p class="role">Full‑Stack Developer</p>
+          <p class="meta">5.0★ · 120 projects</p>
+          <p class="description">Builds scalable web apps with React, Node.js, and cloud‑native backends.</p>
+          <a href="freelancer-profile.html" class="btn ghost small">View profile</a>
+        </article>
+        <article class="freelancer-card card-3d" data-tilt>
+          <div class="avatar avatar-3"></div>
+          <h3>Lina Park</h3>
+          <p class="role">Content Strategist</p>
+          <p class="meta">4.8★ · 60 projects</p>
+          <p class="description">Creates content strategies that connect stories to measurable results.</p>
+          <a href="freelancer-profile.html" class="btn ghost small">View profile</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured services -->
+    <section id="featured-services" class="section alt-bg">
+      <div class="section-header">
+        <h2>Featured services</h2>
+        <p>Structured service listings with clear pricing and timelines.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="service-card card-3d" data-tilt>
+          <h3>Landing page design</h3>
+          <p class="meta">Starting at $250 · 5 days</p>
+          <ul>
+            <li>Responsive layout</li>
+            <li>Conversion‑focused copy</li>
+            <li>Basic animations</li>
+          </ul>
+          <a href="services.html" class="btn primary small">View service</a>
+        </article>
+        <article class="service-card card-3d" data-tilt>
+          <h3>SEO content bundle</h3>
+          <p class="meta">Starting at $180 · 7 days</p>
+          <ul>
+            <li>5 blog posts</li>
+            <li>Keyword research</li>
+            <li>On‑page optimization</li>
+          </ul>
+          <a href="services.html" class="btn primary small">View service</a>
+        </article>
+        <article class="service-card card-3d" data-tilt>
+          <h3>Social media starter kit</h3>
+          <p class="meta">Starting at $220 · 10 days</p>
+          <ul>
+            <li>Content calendar</li>
+            <li>Graphic templates</li>
+            <li>Performance guidelines</li>
+          </ul>
+          <a href="services.html" class="btn primary small">View service</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how-it-works" class="section">
+      <div class="section-header">
+        <h2>How it works</h2>
+        <p>Clear, structured flows for both clients and freelancers.</p>
+      </div>
+      <div class="grid hiw-grid">
+        <div class="hiw-column glass-3d">
+          <h3>For Clients</h3>
+          <ol class="hiw-steps">
+            <li>Sign up as a client.</li>
+            <li>Post your project with budget, deadline, and skills.</li>
+            <li>Review proposals and freelancer profiles.</li>
+            <li>Hire, track milestones, and collaborate via messaging.</li>
+            <li>Release secure payments and leave transparent reviews.</li>
+          </ol>
+        </div>
+        <div class="hiw-column glass-3d">
+          <h3>For Freelancers</h3>
+          <ol class="hiw-steps">
+            <li>Register as a freelancer and complete your profile.</li>
+            <li>Add services and portfolio projects to showcase your work.</li>
+            <li>Apply to relevant projects or get discovered via search.</li>
+            <li>Deliver high‑quality work and manage milestones.</li>
+            <li>Get paid securely and grow through ratings and reviews.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section alt-bg">
+      <div class="section-header">
+        <h2>Trusted by teams & creators</h2>
+        <p>Transparent feedback from both sides of the marketplace.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="testimonial-card card-3d" data-tilt>
+          <p class="quote">
+            “Finding reliable freelancers used to take weeks. Now I can shortlist and hire within a day.”
+          </p>
+          <p class="author">– Omar, Product Manager</p>
+        </article>
+        <article class="testimonial-card card-3d" data-tilt>
+          <p class="quote">
+            “The structured profiles and review system helped me stand out and win better projects.”
+          </p>
+          <p class="author">– Rania, UX Designer</p>
+        </article>
+        <article class="testimonial-card card-3d" data-tilt>
+          <p class="quote">
+            “Milestones, messaging, and secure payments keep every project organized and stress‑free.”
+          </p>
+          <p class="author">– Youssef, Agency Owner</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section id="cta" class="section cta-section">
+      <div class="cta-card card-3d" data-tilt>
+        <h2>Ready to join the freelance economy?</h2>
+        <p>
+          Whether you are hiring or offering services, FreeLanceHub gives you the tools to collaborate
+          confidently.
+        </p>
+        <div class="cta-actions">
+          <a href="signup.html" class="btn primary large">Join as Freelancer</a>
+          <a href="signup.html" class="btn ghost large">Join as Client</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

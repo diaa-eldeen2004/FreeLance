@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Quick Jump</h3>
+      <a href="#signup-main" data-label="Top">⬆️</a>
+      <a href="#role-info" data-label="Roles">👥</a>
+      <a href="#skills" data-label="Skills">🧠</a>
+      <a href="#benefits" data-label="Benefits">✨</a>
+    </div>
+  </aside>
+
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse-freelancers.html">Freelancers</a>
+      <a href="browse-services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="messaging.html">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="signup-main" class="section hero-section">
+      <div class="section-header">
+        <h1 class="hero-title tilt-3d">Create your FreeLance<span class="accent">Hub</span> account</h1>
+        <p class="hero-subtitle">
+          Join as a client to post structured projects, or as a freelancer to showcase your skills and portfolio
+          with transparent ratings.
+        </p>
+      </div>
+      <form class="card-3d" autocomplete="off" style="padding:18px 20px;max-width:520px;margin:0 auto;">
+        <label>
+          Account type
+          <select required>
+            <option value="freelancer">Freelancer</option>
+            <option value="client">Client</option>
+          </select>
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Password
+          <input type="password" placeholder="Create a strong password" required />
+        </label>
+        <label>
+          Confirm password
+          <input type="password" placeholder="Repeat your password" required />
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" required />
+          <span>I agree to the <a href="terms-privacy.html">Terms & Privacy</a></span>
+        </label>
+        <button type="submit" class="btn primary large" disabled>Sign up (front‑end only)</button>
+        <div class="divider">
+          <span>or</span>
+        </div>
+        <button type="button" class="btn ghost large">Continue with Google</button>
+        <p class="helper-text">
+          Already have an account?
+          <a href="login.html">Log in</a>
+        </p>
+      </form>
+    </section>
+
+    <section id="role-info" class="section alt-bg">
+      <div class="section-header">
+        <h2>Choose your role</h2>
+        <p>Each role is optimized for different goals inside the marketplace.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card card-3d" data-tilt>
+          <h3>Freelancer</h3>
+          <p>Showcase your skills, services, and portfolio to attract clients around the world.</p>
+          <ul>
+            <li>Skill‑based profile and service listings</li>
+            <li>Portfolio projects with media and descriptions</li>
+            <li>Ratings, reviews, and ranking system</li>
+          </ul>
+        </article>
+        <article class="info-card card-3d" data-tilt>
+          <h3>Client</h3>
+          <p>Post organized projects with clear budgets, deadlines, and required skills.</p>
+          <ul>
+            <li>Structured project posting flow</li>
+            <li>Proposal management and hiring tools</li>
+            <li>Secure payments with escrow</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-header">
+        <h2>Skill selection (for freelancers)</h2>
+        <p>Help clients discover you faster with clear, categorized skills.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card glass-3d">
+          <h3>Popular skill categories</h3>
+          <p class="hero-subtitle">
+            Web Development · Mobile Apps · Graphic Design · Video Editing · Digital Marketing · Content Writing
+            · UI/UX · Data Analysis · Cybersecurity · AI & Machine Learning
+          </p>
+        </article>
+        <article class="info-card glass-3d">
+          <h3>Tips</h3>
+          <ul>
+            <li>Pick 3–8 skills that match your strongest work.</li>
+            <li>Avoid selecting every category; focused profiles rank better.</li>
+            <li>Use your portfolio to prove each selected skill.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="benefits" class="section cta-section">
+      <div class="cta-card card-3d" data-tilt>
+        <h2>Built for transparency and structure</h2>
+        <p>
+          Your account powers clear profiles, organized service listings, and rating systems that help everyone
+          collaborate with confidence.
+        </p>
+        <div class="cta-actions">
+          <a href="signup.html" class="btn primary large">Create a free account</a>
+          <a href="about.html" class="btn ghost large">Learn more</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

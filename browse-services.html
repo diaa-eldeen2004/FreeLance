@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browse Services | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Browse</h3>
+      <a href="#filters" data-label="Filters">🎛</a>
+      <a href="#results" data-label="Services">🛠</a>
+      <a href="#highlights" data-label="Smart search">✨</a>
+    </div>
+  </aside>
+
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse-freelancers.html">Freelancers</a>
+      <a href="browse-services.html" class="active">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="messaging.html">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="filters" class="section hero-section">
+      <div class="section-header">
+        <h2>Find services</h2>
+        <p>Filter by category, price range, delivery time, and seller level.</p>
+      </div>
+      <div class="search-bar glass-3d">
+        <input type="text" placeholder="Search services, e.g., 'logo design'..." />
+        <select>
+          <option>Category</option>
+          <option>Web Development</option>
+          <option>Graphic Design</option>
+          <option>Marketing</option>
+          <option>Writing</option>
+        </select>
+        <select>
+          <option>Delivery time</option>
+          <option>24 hours</option>
+          <option>3 days</option>
+          <option>7 days</option>
+          <option>Flexible</option>
+        </select>
+      </div>
+      <div class="search-quick-links">
+        <button class="chip">Under $100</button>
+        <button class="chip">Top Rated</button>
+        <button class="chip">Express delivery</button>
+        <button class="chip">New sellers</button>
+      </div>
+    </section>
+
+    <section id="results" class="section">
+      <div class="section-header">
+        <h2>Service results</h2>
+        <p>Each card represents a structured service listing with clear pricing.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="service-card card-3d" data-tilt>
+          <h3>Custom logo package</h3>
+          <p class="meta">$120 · 5 days · Level 2 seller</p>
+          <ul>
+            <li>3 initial concepts</li>
+            <li>Unlimited revisions within scope</li>
+            <li>Source files included</li>
+          </ul>
+          <a href="services.html" class="btn primary small">View service</a>
+        </article>
+        <article class="service-card card-3d" data-tilt>
+          <h3>Landing page copywriting</h3>
+          <p class="meta">$180 · 7 days · Top rated</p>
+          <ul>
+            <li>Conversion‑focused copy</li>
+            <li>SEO optimization</li>
+            <li>A/B testing suggestions</li>
+          </ul>
+          <a href="services.html" class="btn primary small">View service</a>
+        </article>
+        <article class="service-card card-3d" data-tilt>
+          <h3>Social media starter kit</h3>
+          <p class="meta">$220 · 10 days · Level 1 seller</p>
+          <ul>
+            <li>30 post ideas</li>
+            <li>10 designed templates</li>
+            <li>Caption guide</li>
+          </ul>
+          <a href="services.html" class="btn primary small">View service</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="highlights" class="section alt-bg">
+      <div class="section-header">
+        <h2>Smart filtering & recommendations</h2>
+        <p>Improve discovery with dynamic filters, tags, and AI‑powered suggestions.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card glass-3d">
+          <h3>Personalized suggestions</h3>
+          <p>Recommend services based on browsing history and project needs.</p>
+        </article>
+        <article class="info-card glass-3d">
+          <h3>Saved services</h3>
+          <p>Clients can mark services as favorites and revisit them from the dashboard.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

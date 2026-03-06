@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submit Proposal | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Proposal</h3>
+      <a href="#summary" data-label="Summary">📄</a>
+      <a href="#proposal-form" data-label="Proposal">✍️</a>
+      <a href="#portfolio" data-label="Samples">📎</a>
+    </div>
+  </aside>
+
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse-freelancers.html">Freelancers</a>
+      <a href="browse-services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="messaging.html">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="summary" class="section hero-section">
+      <div class="section-header">
+        <h2>Submit a proposal</h2>
+        <p>Freelancers outline their approach, pricing, and timeline for a project.</p>
+      </div>
+      <div class="card-3d" style="padding:16px 18px;margin-bottom:16px;">
+        <h3>Project: Redesign SaaS dashboard</h3>
+        <p class="hero-subtitle">
+          Quick summary of the project so the freelancer can tailor their proposal accordingly.
+        </p>
+      </div>
+    </section>
+
+    <section id="proposal-form" class="section">
+      <form class="card-3d" style="padding:18px 20px;max-width:720px;">
+        <label>
+          Proposal message
+          <textarea rows="5" placeholder="Explain your approach, milestones, and collaboration style." required></textarea>
+        </label>
+        <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:8px;">
+          <label>
+            Price bid (USD)
+            <input type="number" placeholder="e.g., 1200" />
+          </label>
+          <label>
+            Estimated timeline (days)
+            <input type="number" placeholder="e.g., 21" />
+          </label>
+        </div>
+        <label style="margin-top:10px;">
+          Availability
+          <input type="text" placeholder="e.g., 20 hours/week, available from next Monday" />
+        </label>
+        <button type="submit" class="btn primary large" disabled>Submit proposal (front‑end only)</button>
+      </form>
+    </section>
+
+    <section id="portfolio" class="section alt-bg">
+      <div class="section-header">
+        <h2>Attach portfolio samples</h2>
+        <p>Freelancers can add relevant links or files to strengthen their proposal.</p>
+      </div>
+      <div class="info-card glass-3d">
+        <p>
+          This prototype represents attachments and portfolio links. In a full system, this would allow uploading
+          files or choosing from existing portfolio items.
+        </p>
+        <p style="margin-top:8px;font-size:0.85rem;">
+          View a full portfolio gallery:
+          <a href="freelancer-portfolio.html">Freelancer Portfolio Page</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

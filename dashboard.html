@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Dashboard | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Dashboard</h3>
+      <a href="#overview" data-label="Overview">🏠</a>
+      <a href="#projects" data-label="Projects">📁</a>
+      <a href="#messages" data-label="Messages">💬</a>
+      <a href="#stats" data-label="Stats">📊</a>
+      <a href="#saved" data-label="Saved">⭐</a>
+    </div>
+  </aside>
+
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse-freelancers.html">Freelancers</a>
+      <a href="browse-services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="messaging.html">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="overview" class="section hero-section">
+      <div class="section-header">
+        <h2>Welcome back</h2>
+        <p>This unified dashboard works for both freelancers and clients.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card glass-3d">
+          <h3>Role</h3>
+          <p class="hero-subtitle">Freelancer · Switch to client view in Settings.</p>
+        </article>
+        <article class="info-card glass-3d">
+          <h3>Quick stats</h3>
+          <p>3 active projects · 2 proposals pending · 1 payment in escrow.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-header">
+        <h2>Active projects</h2>
+        <p>Quick glance at work that is currently in progress.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="service-card card-3d" data-tilt>
+          <h3>Dashboard redesign</h3>
+          <p class="meta">In progress · Due in 10 days</p>
+          <p>View milestones and uploads on the Project Management page.</p>
+        </article>
+        <article class="service-card card-3d" data-tilt>
+          <h3>Blog content bundle</h3>
+          <p class="meta">Awaiting client review</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="messages" class="section alt-bg">
+      <div class="section-header">
+        <h2>Messages</h2>
+        <p>Recent conversations from the Messaging page.</p>
+      </div>
+      <div class="info-card glass-3d">
+        <p>Preview of latest messages and quick links to open full conversations.</p>
+        <p style="margin-top:6px;"><a href="messaging.html">Open Messaging page</a></p>
+      </div>
+    </section>
+
+    <section id="stats" class="section">
+      <div class="section-header">
+        <h2>Earnings / spending</h2>
+        <p>Simple analytics to track financial performance.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card glass-3d">
+          <h3>Earnings</h3>
+          <p class="hero-subtitle">$3,200 this month · $24,500 total.</p>
+        </article>
+        <article class="info-card glass-3d">
+          <h3>Spending</h3>
+          <p class="hero-subtitle">For clients, this would show spend by project and category.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="saved" class="section alt-bg">
+      <div class="section-header">
+        <h2>Saved freelancers & services</h2>
+        <p>Bookmark profiles and services to revisit later.</p>
+      </div>
+      <div class="info-card glass-3d">
+        <p>Cards here would show a subset of saved items for quick access.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

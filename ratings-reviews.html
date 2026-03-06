@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ratings & Reviews | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Reviews</h3>
+      <a href="#summary">Overview</a>
+      <a href="#leave-review">Leave review</a>
+      <a href="#history">Past feedback</a>
+    </div>
+  </aside>
+
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse-freelancers.html">Freelancers</a>
+      <a href="browse-services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="messaging.html">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="summary" class="section hero-section">
+      <div class="section-header">
+        <h2>Ratings & reviews</h2>
+        <p>Both clients and freelancers leave feedback after project completion.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card glass-3d">
+          <h3>Average rating</h3>
+          <p class="hero-subtitle">4.9★ across 120 completed projects.</p>
+        </article>
+        <article class="info-card glass-3d">
+          <h3>Rating breakdown</h3>
+          <p>5★ · 90%, 4★ · 8%, 3★ · 2%, 2★ & 1★ · 0%.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="leave-review" class="section">
+      <div class="section-header">
+        <h2>Leave a review</h2>
+        <p>Simple UI for star rating and written feedback.</p>
+      </div>
+      <form class="card-3d" style="padding:18px 20px;max-width:640px;">
+        <label>
+          Star rating
+          <select>
+            <option>5★ Excellent</option>
+            <option>4★ Good</option>
+            <option>3★ Average</option>
+            <option>2★ Poor</option>
+            <option>1★ Very poor</option>
+          </select>
+        </label>
+        <label>
+          Written feedback
+          <textarea rows="4" placeholder="Share what went well and what could be improved." required></textarea>
+        </label>
+        <button type="submit" class="btn primary large" disabled>Submit review (front‑end only)</button>
+      </form>
+    </section>
+
+    <section id="history" class="section alt-bg">
+      <div class="section-header">
+        <h2>Feedback history</h2>
+        <p>Transparent record of reviews to support trust and accountability.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="testimonial-card card-3d" data-tilt>
+          <p class="quote">
+            “Clear communication and delivered ahead of schedule. Would happily work together again.”
+          </p>
+          <p class="author">– Client · 5★</p>
+        </article>
+        <article class="testimonial-card card-3d" data-tilt>
+          <p class="quote">
+            “Project scope evolved, but we found a fair solution thanks to the structured milestone system.”
+          </p>
+          <p class="author">– Freelancer · 4★</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

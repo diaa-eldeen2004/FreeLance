@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browse Freelancers | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Browse</h3>
+      <a href="#filters" data-label="Filters">🎛</a>
+      <a href="#results" data-label="Freelancers">👤</a>
+      <a href="#highlights" data-label="Highlights">⭐</a>
+    </div>
+  </aside>
+
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse-freelancers.html" class="active">Freelancers</a>
+      <a href="browse-services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="messaging.html">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="filters" class="section hero-section">
+      <div class="section-header">
+        <h2>Find freelancers</h2>
+        <p>Filter by skill, rating, price, experience, and category.</p>
+      </div>
+      <div class="search-bar glass-3d">
+        <input type="text" placeholder="Search by name, skill, or keyword..." />
+        <select>
+          <option>Skill</option>
+          <option>Web Development</option>
+          <option>Graphic Design</option>
+          <option>Digital Marketing</option>
+          <option>Content Writing</option>
+        </select>
+        <select>
+          <option>Rating</option>
+          <option>4★ and up</option>
+          <option>4.5★ and up</option>
+          <option>Top rated</option>
+        </select>
+      </div>
+      <div class="search-quick-links">
+        <button class="chip">Junior level</button>
+        <button class="chip">Mid‑level</button>
+        <button class="chip">Senior / Expert</button>
+        <button class="chip">Remote only</button>
+      </div>
+    </section>
+
+    <section id="results" class="section">
+      <div class="section-header">
+        <h2>Freelancer results</h2>
+        <p>Cards show key profile details, ratings, and hourly rate.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="freelancer-card card-3d" data-tilt>
+          <div class="avatar"></div>
+          <h3>Sarah Johnson</h3>
+          <p class="role">UI/UX Designer</p>
+          <p class="meta">4.9★ · 85 projects · $40/hr</p>
+          <p class="description">Specialized in dashboards, mobile interfaces, and design systems.</p>
+          <a href="freelancer-profile.html" class="btn ghost small">View profile</a>
+        </article>
+        <article class="freelancer-card card-3d" data-tilt>
+          <div class="avatar"></div>
+          <h3>Mohamed Hassan</h3>
+          <p class="role">Full‑Stack Developer</p>
+          <p class="meta">5.0★ · 120 projects · $45/hr</p>
+          <p class="description">Builds secure, scalable web apps with modern stacks.</p>
+          <a href="freelancer-profile.html" class="btn ghost small">View profile</a>
+        </article>
+        <article class="freelancer-card card-3d" data-tilt>
+          <div class="avatar"></div>
+          <h3>Lina Park</h3>
+          <p class="role">Content Strategist</p>
+          <p class="meta">4.8★ · 60 projects · $35/hr</p>
+          <p class="description">Drives engagement through researched, structured content.</p>
+          <a href="freelancer-profile.html" class="btn ghost small">View profile</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="highlights" class="section alt-bg">
+      <div class="section-header">
+        <h2>Smart discovery</h2>
+        <p>In a full system, filters and AI recommendations surface the best matches.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card glass-3d">
+          <h3>AI recommendations</h3>
+          <p>Suggest freelancers based on project requirements and past hiring behavior.</p>
+        </article>
+        <article class="info-card glass-3d">
+          <h3>Saved freelancers</h3>
+          <p>Clients can bookmark talent and revisit profiles later from their dashboard.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

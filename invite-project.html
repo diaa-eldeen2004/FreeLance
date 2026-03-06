@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invite to Project | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Invite</h3>
+      <a href="#hero" data-label="Top">⬆️</a>
+      <a href="#project-brief" data-label="Brief">📄</a>
+      <a href="#details" data-label="Details">🧾</a>
+    </div>
+  </aside>
+
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse-freelancers.html" class="active">Freelancers</a>
+      <a href="browse-services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="messaging.html">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="hero" class="section hero-section">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title tilt-3d">Invite Ahmed Ali to your project</h1>
+          <p class="hero-subtitle">
+            Send a structured invitation so the freelancer clearly understands your goals, timeline, and budget.
+          </p>
+          <div class="hero-stats">
+            <div class="stat-card glass-3d">
+              <span class="stat-number">4.9★</span>
+              <span class="stat-label">120 reviews</span>
+            </div>
+            <div class="stat-card glass-3d">
+              <span class="stat-number">Full‑Stack</span>
+              <span class="stat-label">Web applications</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="card-3d floating-card" data-tilt>
+            <h3>Freelancer snapshot</h3>
+            <p>Ahmed Ali · Full‑Stack Developer</p>
+            <div class="pill-row">
+              <span class="pill">React</span>
+              <span class="pill">Node.js</span>
+              <span class="pill">APIs</span>
+            </div>
+            <p class="hero-subtitle">Location: Remote · GMT+2</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="project-brief" class="section">
+      <div class="section-header">
+        <h2>Project brief</h2>
+        <p>Summarize what you want this freelancer to work on.</p>
+      </div>
+      <form class="card-3d" style="padding:18px 20px;max-width:720px;">
+        <label>
+          Project title
+          <input type="text" placeholder="e.g., Build an admin dashboard for my SaaS" />
+        </label>
+        <label>
+          Short description
+          <textarea rows="4" placeholder="Explain the main goal, users, and expected outcome."></textarea>
+        </label>
+      </form>
+    </section>
+
+    <section id="details" class="section alt-bg">
+      <div class="section-header">
+        <h2>Scope, budget, and timeline</h2>
+        <p>Clear details make it easier for the freelancer to accept or negotiate.</p>
+      </div>
+      <form class="card-3d" style="padding:18px 20px;max-width:720px;">
+        <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;">
+          <label>
+            Budget (USD)
+            <input type="number" placeholder="e.g., 2000" />
+          </label>
+          <label>
+            Deadline
+            <input type="date" />
+          </label>
+        </div>
+        <label style="margin-top:10px;">
+          Key requirements
+          <textarea rows="4" placeholder="List important features, tech stack preferences, or milestones."></textarea>
+        </label>
+        <button type="submit" class="btn primary large" disabled>Send invite (front‑end only)</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

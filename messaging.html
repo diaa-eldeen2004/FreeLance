@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Messaging | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Messages</h3>
+      <a href="#threads">Conversations</a>
+      <a href="#chat">Chat window</a>
+      <a href="#sharing">File sharing</a>
+    </div>
+  </aside>
+
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse-freelancers.html">Freelancers</a>
+      <a href="browse-services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="messaging.html" class="active">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="threads" class="section hero-section">
+      <div class="section-header">
+        <h2>Messaging center</h2>
+        <p>Real‑time chat between clients and freelancers for each project.</p>
+      </div>
+      <div class="grid" style="grid-template-columns:260px minmax(0,1fr);gap:16px;">
+        <aside class="glass-3d" style="padding:10px 12px;max-height:420px;overflow:auto;">
+          <h3 style="font-size:0.9rem;margin-bottom:6px;">Conversations</h3>
+          <div class="chip">Dashboard redesign · Client</div>
+          <div class="chip">Content bundle · Freelancer</div>
+          <div class="chip">Video project · Client</div>
+        </aside>
+        <section id="chat" class="card-3d" style="padding:14px 16px;min-height:260px;">
+          <h3 style="margin-bottom:8px;">Chat window</h3>
+          <div style="height:190px;border-radius:14px;padding:8px 10px;background:rgba(15,23,42,0.9);overflow:auto;">
+            <p style="font-size:0.8rem;color:var(--text-soft);">
+              This prototype shows the layout for real‑time messaging. In a full system, messages would stream here.
+            </p>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:10px;">
+            <input type="text" placeholder="Type a message..." style="flex:1;border-radius:999px;border:1px solid rgba(148,163,184,0.5);background:rgba(15,23,42,0.95);padding:8px 12px;color:#e5e7eb;" />
+            <button class="btn primary small" type="button">Send</button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="sharing" class="section alt-bg">
+      <div class="section-header">
+        <h2>File sharing & project discussion</h2>
+        <p>Share briefs, designs, or deliverables securely inside each conversation.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card glass-3d">
+          <h3>File uploads</h3>
+          <p>In a real build, this would support documents, images, and compressed project files.</p>
+        </article>
+        <article class="info-card glass-3d">
+          <h3>Project links</h3>
+          <p>Connect each conversation to project milestones and tasks for clear context.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

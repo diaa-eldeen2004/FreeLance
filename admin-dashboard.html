@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Admin</h3>
+      <a href="#overview" data-label="Overview">📊</a>
+      <a href="#users" data-label="Users">👥</a>
+      <a href="#transactions" data-label="Transactions">💳</a>
+      <a href="#disputes" data-label="Disputes">⚠️</a>
+    </div>
+  </aside>
+
+  <header class="navbar glass-3d">
+    <a href="admin-dashboard.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span> Admin</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Back to site</a>
+      <a href="admin-dashboard.html" class="active">Admin home</a>
+      <a href="admin-users.html">Users</a>
+      <a href="admin-transactions.html">Transactions</a>
+      <a href="admin-disputes.html">Disputes</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log out</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="overview" class="section hero-section">
+      <div class="section-header">
+        <h2>Platform overview</h2>
+        <p>High‑level stats for monitoring the marketplace.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card glass-3d">
+          <h3>Users</h3>
+          <p>1,200 freelancers · 450 clients.</p>
+        </article>
+        <article class="info-card glass-3d">
+          <h3>Active projects</h3>
+          <p>76 running · 12 under review.</p>
+        </article>
+        <article class="info-card glass-3d">
+          <h3>Monthly volume</h3>
+          <p>$80,000 processed.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="users" class="section">
+      <div class="section-header">
+        <h2>Manage users</h2>
+        <p>Approve freelancers, suspend accounts, and review reports.</p>
+      </div>
+      <div class="info-card glass-3d">
+        <p>UI placeholder for a table of users with actions (approve, block, verify skills).</p>
+      </div>
+    </section>
+
+    <section id="transactions" class="section alt-bg">
+      <div class="section-header">
+        <h2>Transactions</h2>
+        <p>Monitor payments, refunds, and suspicious activity.</p>
+      </div>
+      <div class="info-card glass-3d">
+        <p>Analytics and logs would be shown here in a full implementation.</p>
+      </div>
+    </section>
+
+    <section id="disputes" class="section">
+      <div class="section-header">
+        <h2>Disputes & fraud monitoring</h2>
+        <p>Admins can intervene when there are conflicts or suspicious behavior.</p>
+      </div>
+      <div class="info-card glass-3d">
+        <p>Structured view of disputes, evidence, and resolutions.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          Admin tools help keep the marketplace secure, fair, and healthy.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Main site</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub Admin.</span>
+      <div class="footer-badges">
+        <span class="badge">🔒 Internal tools</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

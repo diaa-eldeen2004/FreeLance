@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Listings | FreeLanceHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <aside class="side-shortcuts">
+    <div class="side-shortcuts-inner glass-3d">
+      <h3>Projects</h3>
+      <a href="#filters" data-label="Filters">🎛</a>
+      <a href="#listings" data-label="Projects">📁</a>
+      <a href="#cta" data-label="Post project">➕</a>
+    </div>
+  </aside>
+
+ <!-- Navbar -->
+  <header class="navbar glass-3d">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-cube"></span>
+      <span>FreeLance<span class="accent">Hub</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse-freelancers.html">Freelancers</a>
+      <a href="browse-services.html">Services</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="messaging.html">Messaging</a>
+      <a href="notifications.html">Notifications</a>
+      <a href="about.html">About</a>
+      <a href="settings.html">Settings</a>
+      <a href="help-support.html">Help</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn ghost">Log in</a>
+      <a href="signup.html" class="btn primary">Join as Freelancer</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="filters" class="section hero-section">
+      <div class="section-header">
+        <h2>Browse projects</h2>
+        <p>Freelancers search for matching projects using clear filters.</p>
+      </div>
+      <div class="search-bar glass-3d">
+        <input type="text" placeholder="Search projects by title, skill, or keyword..." />
+        <select>
+          <option>Budget range</option>
+          <option>Under $500</option>
+          <option>$500 – $2000</option>
+          <option>$2000+</option>
+        </select>
+        <select>
+          <option>Deadline</option>
+          <option>1 week</option>
+          <option>2–4 weeks</option>
+          <option>Flexible</option>
+        </select>
+      </div>
+      <div class="search-quick-links">
+        <button class="chip">New projects</button>
+        <button class="chip">High budget</button>
+        <button class="chip">Fixed price</button>
+        <button class="chip">Hourly</button>
+      </div>
+    </section>
+
+    <section id="listings" class="section">
+      <div class="section-header">
+        <h2>Project cards</h2>
+        <p>Each card shows core information plus an apply button.</p>
+      </div>
+      <div class="grid cards-grid">
+        <article class="service-card card-3d" data-tilt>
+          <h3>Redesign SaaS dashboard</h3>
+          <p class="meta">$1,200 · 3 weeks · UI/UX, React</p>
+          <p>Improve usability and visual hierarchy for an analytics platform.</p>
+          <a href="proposal-submission.html" class="btn primary small">Apply</a>
+        </article>
+        <article class="service-card card-3d" data-tilt>
+          <h3>Content for marketing website</h3>
+          <p class="meta">$600 · 2 weeks · Copywriting, SEO</p>
+          <p>Create homepage, features, and about copy for a B2B product.</p>
+          <a href="proposal-submission.html" class="btn primary small">Apply</a>
+        </article>
+        <article class="service-card card-3d" data-tilt>
+          <h3>Social media video bundle</h3>
+          <p class="meta">$900 · 1 month · Video editing</p>
+          <p>Produce a set of short videos optimized for multiple platforms.</p>
+          <a href="proposal-submission.html" class="btn primary small">Apply</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="cta" class="section cta-section">
+      <div class="cta-card card-3d" data-tilt>
+        <h2>Have work to publish?</h2>
+        <p>Clients can create structured project postings in a few steps.</p>
+        <div class="cta-actions">
+          <a href="project-posting.html" class="btn primary large">Post a project</a>
+          <a href="login.html" class="btn ghost large">Sign in as client</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <div class="nav-logo">
+          <span class="logo-cube small"></span>
+          <span>FreeLance<span class="accent">Hub</span></span>
+        </div>
+        <p class="footer-text">
+          A structured, transparent freelance marketplace built to support modern remote work.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="browse-freelancers.html">Browse freelancers</a>
+        <a href="browse-services.html">Browse services</a>
+        <a href="projects.html">Browse projects</a>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="about.html">About</a>
+        <a href="help-support.html">Help & support</a>
+        <a href="terms-privacy.html">Terms & privacy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 FreeLanceHub. All rights reserved.</span>
+      <div class="footer-badges">
+        <span class="badge">⭐ Secure payments</span>
+        <span class="badge">✔ Verified reviews</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
